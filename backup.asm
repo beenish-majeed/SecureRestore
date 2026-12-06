@@ -3,18 +3,24 @@
 backupDone BYTE "Backup created successfully.",0
 backupError BYTE "Backup failed.",0
 noFile BYTE "No saved file found.",0
+recordFailed BYTE "Could not save file record.",0
 
 .code
 
 CreateBackup PROC
 
     call SelectFile
+
     call CopyFileToBackup
 
     cmp eax, 0
     je BackupFailed
 
     call SaveFileName
+
+    cmp eax, 0
+    je RecordError
+
     call LogBackup
 
     mov edx, OFFSET backupDone
@@ -24,13 +30,22 @@ CreateBackup PROC
     ret
 
 BackupFailed:
+
     mov edx, OFFSET backupError
     call WriteString
     call Crlf
+
+    ret
+
+RecordError:
+
+    mov edx, OFFSET recordFailed
+    call WriteString
+    call Crlf
+
     ret
 
 CreateBackup ENDP
-
 
 AutoBackup PROC
 
@@ -66,7 +81,6 @@ AutoFailed:
 
 AutoBackup ENDP
 
-
 SaveFileName PROC
 
     mov edx, OFFSET recordName
@@ -77,12 +91,9 @@ SaveFileName PROC
 
     mov destHandle, eax
 
-    mov edx, OFFSET fileName
-    call Str_length
-
-    mov ecx, eax
     mov eax, destHandle
     mov edx, OFFSET fileName
+    mov ecx, fileNameLength
 
     call WriteToFile
 
@@ -93,11 +104,11 @@ SaveFileName PROC
     ret
 
 SaveFailed:
+
     mov eax, 0
     ret
 
 SaveFileName ENDP
-
 
 CopyFileToBackup PROC
 
