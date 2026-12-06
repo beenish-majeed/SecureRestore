@@ -2,6 +2,7 @@
 
 restoreDone BYTE "File restored successfully.",0
 restoreFailed BYTE "Restoration failed.",0
+historyTitle BYTE "--- Activity History ---",0
 historyMissing BYTE "History not found.",0
 
 .code
@@ -98,17 +99,28 @@ ViewHistory PROC
 
     call ReadFromFile
 
+    cmp eax, 0
+    je CloseNoHistory
+
     mov historyData[eax], 0
+
+    mov edx, OFFSET historyTitle
+    call WriteString
+    call Crlf
 
     mov edx, OFFSET historyData
     call WriteString
+    call Crlf
 
     mov eax, sourceHandle
     call CloseFile
 
-    call Crlf
-
     ret
+
+CloseNoHistory:
+
+    mov eax, sourceHandle
+    call CloseFile
 
 NoHistory:
 

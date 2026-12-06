@@ -9,7 +9,6 @@ SelectFile PROC
     mov edx, OFFSET askFile
     call WriteString
     call Crlf
-    call Crlf
 
     mov edx, OFFSET fileName
     mov ecx, 259

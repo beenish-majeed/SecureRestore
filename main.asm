@@ -19,6 +19,7 @@ originalSize DD ?
 backupSize DD ?
 fileNameLength DD ?
 
+menuTitle BYTE "===== SecureRestore Menu =====",0
 option1 BYTE "1. Manual Backup",0
 option2 BYTE "2. Automatic Backup",0
 option3 BYTE "3. Monitor File",0
@@ -42,6 +43,12 @@ INCLUDE reports.asm
 main PROC
 
 Menu:
+    call Crlf
+
+    mov edx, OFFSET menuTitle
+    call WriteString
+    call Crlf
+
     mov edx, OFFSET option1
     call WriteString
     call Crlf
@@ -70,10 +77,12 @@ Menu:
     call WriteString
     call Crlf
 
+    call Crlf
     mov edx, OFFSET choiceText
     call WriteString
 
     call ReadInt
+    call Crlf
 
     cmp eax, 1
     je Manual
