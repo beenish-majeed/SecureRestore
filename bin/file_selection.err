@@ -1,0 +1,31 @@
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(1) : Error A2096: Model is not declared
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(3) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(5) : Error A2096: Model is not declared
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(7) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(9) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(10) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(12) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(13) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(15) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(17) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(19) : Error A2142: Unmatched block nesting: SelectFile
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(22) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(24) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(25) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(27) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(28) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(30) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(32) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(33) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(34) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(36) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(38) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(40) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(41) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(43) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(44) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(46) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(47) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(48) : Error A2082: Must be in segment block
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(50) : Error A2142: Unmatched block nesting: LoadFileName
+c:\Users\beeni\OneDrive\Documents\REPO\SecureRestore\bin\file_selection.asm(50) : Error A2099: END directive required at end of file
