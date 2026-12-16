@@ -1,4 +1,4 @@
-INCLUDE C:\Users\beeni\.vscode\extensions\istareatscreens.masm-runner-1.0.0\native\irvine\Irvine32.inc
+INCLUDE c:\Users\beeni\.vscode\extensions\istareatscreens.masm-runner-1.0.0\native\irvine\Irvine32.inc
 
 .data
 
