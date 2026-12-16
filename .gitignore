@@ -1,0 +1,28 @@
+# MASM Build Files
+bin/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lst
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+
+# SecureRestore Generated Files
+backups/
+recovered/
+*.bak
+*.log
+*.tmp
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Text Files
+*.txt
